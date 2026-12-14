@@ -1,4 +1,3 @@
-# Jeo
 <?php
 session_start();
  
